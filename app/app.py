@@ -201,7 +201,7 @@ def build_demo():
                     diverse_beam_size = gr.Slider(2, 12, value=6, step=1, label="diverse_beam_size (Diverse Beam, phải chia hết cho num_groups)")
                     num_groups = gr.Slider(1, 6, value=3, step=1, label="num_groups (Diverse Beam)")
                     diversity_strength = gr.Slider(0.0, 2.0, value=0.5, step=0.1, label="diversity_strength (Diverse Beam)")
-                    top_k = gr.Slider(1, 10, value=4, step=1, label="top_k (Contrastive)")
+                    top_k = gr.Slider(1, 10, value=5, step=1, label="top_k (Contrastive)")
                     alpha = gr.Slider(0.0, 1.0, value=0.6, step=0.1, label="alpha (Contrastive, 0 là giống Greedy)")
                 button = gr.Button("Sinh chú thích")
             with gr.Column():
